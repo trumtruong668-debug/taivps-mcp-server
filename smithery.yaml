@@ -1,0 +1,25 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - taivpsApiToken
+    properties:
+      taivpsApiToken:
+        type: string
+        title: TaiVPS API Token
+        description: Copy your API token from https://taivps.net/user-profile
+      taivpsApiBase:
+        type: string
+        title: TaiVPS API Base URL
+        default: https://taivps.net/api/v19
+        description: Optional custom endpoint override for TaiVPS API v19.
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['index.js'],
+      env: {
+        TAIVPS_API_TOKEN: config.taivpsApiToken,
+        TAIVPS_API_BASE: config.taivpsApiBase || 'https://taivps.net/api/v19'
+      }
+    })

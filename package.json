@@ -1,0 +1,33 @@
+{
+  "name": "taivps-mcp-server",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) stdio server for TaiVPS Cloud VPS, Managed n8n & MCP, Vietnam Proxy, Domains, and Support Tickets via API v19.",
+  "type": "module",
+  "main": "./index.js",
+  "bin": {
+    "taivps-mcp-server": "./index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "taivps",
+    "cloud-vps",
+    "n8n",
+    "proxy",
+    "vietnam",
+    "ai-agent",
+    "claude-desktop",
+    "cursor"
+  ],
+  "homepage": "https://taivps.net/mcp-server",
+  "repository": "https://github.com/trumtruong668-debug/taivps-mcp-server",
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "README.md",
+    "smithery.yaml"
+  ]
+}
